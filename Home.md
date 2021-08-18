@@ -79,9 +79,10 @@ For a primer on diffusion-weighted imaging for characterization of gray matter m
 
 3. Vogt NM, Hunt JF, Adluru N, Ma Y, Van Hulle CA, Iii DC, Kecskemeti SR, Chin NA, Carlsson CM, Asthana S, Johnson SC. Interaction of amyloid and tau on cortical microstructure in cognitively unimpaired adults. _Alzheimer's & Dementia_. 2021 May 13.
 
+4. McPhee GM, Downey LA, Wesnes KA, Stough C. The Neurocognitive Effects of Bacopa monnieri and Cognitive Training on Markers of Brain Microstructure in Healthy Older Adults. Frontiers in aging neuroscience. 2021 Feb 22;13:56.
 
-4. Vogt NM, Hunt JF, Adluru N, Dean III DC, Johnson SC, Asthana S, Yu JP, Alexander AL, Bendlin BB. Cortical microstructural alterations in mild cognitive impairment and Alzheimer’s disease dementia. _Cerebral Cortex_. 2020 May 14;30(5):2948-60.
+5. Vogt NM, Hunt JF, Adluru N, Dean III DC, Johnson SC, Asthana S, Yu JP, Alexander AL, Bendlin BB. Cortical microstructural alterations in mild cognitive impairment and Alzheimer’s disease dementia. _Cerebral Cortex_. 2020 May 14;30(5):2948-60.
 
-5. Yasuno F, Ando D, Yamamoto A, Koshino K, Yokota C. Dendrite complexity of the posterior cingulate cortex as a substrate for recovery from post-stroke depression: a pilot study. _Psychiatry Research: Neuroimaging_. 2019 May 30;287:49-55.
+6. Yasuno F, Ando D, Yamamoto A, Koshino K, Yokota C. Dendrite complexity of the posterior cingulate cortex as a substrate for recovery from post-stroke depression: a pilot study. _Psychiatry Research: Neuroimaging_. 2019 May 30;287:49-55.
 
-6. Kamagata K, Zalesky A, Hatano T, Ueda R, Di Biase MA, Okuzumi A, Shimoji K, Hori M, Caeyenberghs K, Pantelis C, Hattori N. Gray Matter Abnormalities in Idiopathic P arkinson's Disease: Evaluation by Diffusional Kurtosis Imaging and Neurite Orientation Dispersion and Density Imaging. _Human brain mapping_. 2017 Jul;38(7):3704-22.
+7. Kamagata K, Zalesky A, Hatano T, Ueda R, Di Biase MA, Okuzumi A, Shimoji K, Hori M, Caeyenberghs K, Pantelis C, Hattori N. Gray Matter Abnormalities in Idiopathic P arkinson's Disease: Evaluation by Diffusional Kurtosis Imaging and Neurite Orientation Dispersion and Density Imaging. _Human brain mapping_. 2017 Jul;38(7):3704-22.

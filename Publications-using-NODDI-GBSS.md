@@ -5,7 +5,7 @@
 
 3. Gozdas E, Fingerhut H, Dacorro L, Bruno JL, Hosseini SH. Neurite Imaging Reveals Widespread Alterations in Gray and White Matter Neurite Morphology in Healthy Aging and Amnestic Mild Cognitive Impairment. _Cerebral Cortex_. 2021 Dec;31(12):5570-8.
 
-4. Yuan T, Ying J, Li C, Jin L, Kang J, Shi Y, Gui S, Liu C, Wang R, Zuo Z, Zhang Y. In vivo characterization of cortical and white matter microstructural pathology in growth hormone-secreting pituitary adenoma. _Frontiers in Oncology_. 2021 Apr 12;11:853.
+4. Yuan T, Ying J, Li C, Jin L, Kang J, Shi Y, Gui S, Liu C, Wang R, Zuo Z, Zhang Y. _In vivo_ characterization of cortical and white matter microstructural pathology in growth hormone-secreting pituitary adenoma. _Frontiers in Oncology_. 2021 Apr 12;11:853.
 
 5. Vogt NM, Hunt JF, Adluru N, Ma Y, Van Hulle CA, Iii DC, Kecskemeti SR, Chin NA, Carlsson CM, Asthana S, Johnson SC. Interaction of amyloid and tau on cortical microstructure in cognitively unimpaired adults. _Alzheimer's & Dementia_. 2021 May 13.
 

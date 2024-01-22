@@ -5,7 +5,7 @@
 
 3. Arai T, Kamagata K, Uchida W, Andica C, Takabayashi K, Saito Y, Tuerxun R, Mahemuti Z, Morita Y, Irie R, Kirino E. Reduced neurite density index in the prefrontal cortex of adults with autism assessed using neurite orientation dispersion and density imaging. _Frontiers in Neurology_. 2023;14.
 
-4. DiPiero MA, Surgent OJ, Travers BG, Alexander AL, Lainhart JE, Dean III DC. Gray matter microstructure differences in autistic males: A gray matter based spatial statistics study. NeuroImage: Clinical. 2023 Jan 1;37:103306.
+4. DiPiero MA, Surgent OJ, Travers BG, Alexander AL, Lainhart JE, Dean III DC. Gray matter microstructure differences in autistic males: A gray matter based spatial statistics study._NeuroImage: Clinical_. 2023 Jan 1;37:103306.
 
 5. Wang W, Yu Q, Liang W, Xu F, Li Z, Tang Y, Liu S. Altered cortical microstructure in preterm infants at term-equivalent age relative to term-born neonates. _Cerebral Cortex_. 2023 Feb 1;33(3):651-62.
 
